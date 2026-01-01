@@ -1,0 +1,13 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 100px;
+}
+
+#alert {
+  font-size: 24px;
+  padding: 20px;
+  color: white;
+  background-color: green;
+  border-radius: 10px;
+}
